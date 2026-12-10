@@ -8,7 +8,7 @@ Hexen is built with [BLIT386](https://blit386.dev) and uses the PICO-8 color pal
 
 ## Pages
 
-1. [Installation](Installation) – install Bun, get the code and start the game on Arch Linux.
+1. [Installation](Installation) – install Bun, get the code and start the game (Arch Linux, other Linux distributions, macOS and Windows).
 2. [Getting Started](Getting-Started) – your first game, step by step.
 3. [Basic Usage](Basic-Usage) – placing stacks by dragging or by tapping.
 4. [Rules](Rules) – merging, clearing, scoring, locked cells, new colors and the end of the game.

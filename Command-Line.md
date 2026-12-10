@@ -21,15 +21,6 @@ bun run preview
 
 The second command prints `Local:   http://localhost:4173/`. The built game first shows the BLIT386 engine logo for a moment and then the title screen. The development server (`bun run dev`) skips the logo.
 
-### Logo parameters `?nosplash` and `?splash`
-
-| Address ends with | Result |
-|---|---|
-| `?nosplash` | The built game starts without the BLIT386 logo. |
-| `?splash` | The development server also shows the BLIT386 logo. |
-
-You can combine parameters with `&`, for example `http://localhost:4173/?nosplash&seed=42`.
-
 ## Address parameter `?seed=`
 
 Add `?seed=` with a whole number to the address to get the same stacks every time:
@@ -47,6 +38,22 @@ The screenshots in this wiki use `?seed=42`. The value is read as a number and m
 | `?seed=` (empty value) | the same as `?seed=0` |
 | `?seed=1e1` | the same as `?seed=10` (number notation is accepted) |
 | `?seed=abc` or `?seed=1.5` | not a whole number: random stacks |
+
+## Engine address parameters
+
+The game engine BLIT386 reads these parameters from the address. They have no value; just add the name:
+
+| Address ends with | Result |
+|---|---|
+| `?nosplash` | The built game starts without the BLIT386 logo. |
+| `?splash` | The development server (`bun run dev`) also shows the BLIT386 logo. |
+| `?reducedmotion` | Reduced motion on: no flying specks (see [Settings](Settings#reduced-motion)). |
+| `?noreducedmotion` | Reduced motion off, even if the system asks for reduced motion. |
+| `?backend=software` | Draws with the software renderer instead of WebGPU. Useful if the game looks wrong or does not start in your browser. `BT.testState().backend` then returns `software`. |
+
+Without `?backend=software` the engine uses WebGPU when the browser supports it and falls back to the software renderer otherwise.
+
+Combine several parameters with `&`, for example `http://localhost:4173/?nosplash&seed=42`.
 
 ## Browser console
 

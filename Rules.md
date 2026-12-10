@@ -49,7 +49,7 @@ The game starts with 3 piece colors (red, green, blue). More colors join as the 
 When every open cell holds a stack:
 
 - If you still have a hammer, the banner `BOARD FULL - USE HAMMER` appears. Use the hammer to free a cell (see [Hammer and Swap](Hammer-and-Swap)).
-- If you have no hammer left, the game is over. The **GAME OVER** box shows your score and your best score. When the score is a new best, `BEST` is shown in yellow.
+- If you have no hammer left, the game is over. The **GAME OVER** box shows your score and your best score. When the score is at least your best score (a new best, or the same as your best), `BEST` is shown in yellow.
 
 ![The banner BOARD FULL - USE HAMMER on a full board, with HAMMER 4 still available](images/board-full.png)
 

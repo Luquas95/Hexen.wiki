@@ -35,6 +35,13 @@ If the browser blocks local storage (for example in some private modes), the gam
 
 If your system or browser asks for reduced motion (`prefers-reduced-motion`), Hexen does not show the flying specks when stacks clear, break or unlock. Everything else works the same.
 
+You can override the system setting for one page with an address parameter (see [Command Line](Command-Line#engine-address-parameters)):
+
+| Address ends with | Result |
+|---|---|
+| `?reducedmotion` | Reduced motion on: no flying specks, whatever the system says. |
+| `?noreducedmotion` | Reduced motion off: specks are shown, whatever the system says. |
+
 ## Difficulty numbers
 
 The rules use the numbers at the top of `src/logic.js`. If you change them while `bun run dev` is running, the game in the browser keeps the game in progress. Some numbers take effect in that game right away (for example `CLEAR_COUNT`: the next settle already uses the new value), others only from the next new game (for example `START_HAMMERS`). Reload the page to start over with all new values.
@@ -53,4 +60,4 @@ The rules use the numbers at the top of `src/logic.js`. If you change them while
 | `HAMMER_EVERY` | `150` | Points per extra hammer |
 | `SWAP_EVERY` | `100` | Points per extra swap |
 
-After a change, run `bun test`. Some tests expect the default values and fail after a change: the test `colors are added as the score grows` expects 3 colors at the start and 7 at most (it fails when you change `START_COLORS` or the number of values in `COLOR_THRESHOLDS`), and the board test expects 19 cells (it fails when you change `BOARD_RADIUS`).
+The rule tests (`bun test`) are written for the default values. After you change a number, `bun test` may report failing tests (for example with `CLEAR_COUNT` set to `4` several merge tests fail). This does not stop the game from running. Set the default values back to get `0 fail` again.

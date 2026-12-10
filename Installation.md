@@ -10,6 +10,8 @@ Hexen runs in a web browser. You need [Bun](https://bun.sh) to install its depen
 
 ## Arch Linux
 
+The steps below are tested on a clean Arch Linux system. For other systems see [Other Linux distributions](#other-linux-distributions) and [macOS and Windows](#macos-and-windows).
+
 1. Install Git and Bun. Bun is in the AUR as `bun-bin`; this example uses the AUR helper `yay`:
 
    ```sh
@@ -34,6 +36,34 @@ Hexen runs in a web browser. You need [Bun](https://bun.sh) to install its depen
    bun --version
    ```
 
+## Other Linux distributions
+
+1. Install Git, curl and unzip with your distribution's package manager (for example `sudo apt install git curl unzip` on Debian or Ubuntu, `sudo dnf install git curl unzip` on Fedora).
+2. Install Bun with the official install script. It installs Bun into `~/.bun` and adds it to your shell profile; for the current terminal, add it to `PATH` yourself:
+
+   ```sh
+   curl -fsSL https://bun.sh/install | bash
+   export PATH="$HOME/.bun/bin:$PATH"
+   ```
+
+3. Get the code, install the dependencies and check that everything works:
+
+   ```sh
+   git clone https://github.com/Luquas95/Hexen.git
+   cd Hexen
+   bun install
+   bun test
+   bun --version
+   ```
+
+   `bun test` must end with `0 fail`; `bun --version` prints the Bun version.
+
+Then continue with [Start the game](#start-the-game).
+
+## macOS and Windows
+
+Install Git and Bun as described in the official guides: [Git downloads](https://git-scm.com/downloads) and [Bun installation](https://bun.sh/docs/installation). Then run the same commands as in step 3 of [Other Linux distributions](#other-linux-distributions) in a terminal (on Windows in PowerShell), and continue with [Start the game](#start-the-game).
+
 ## Start the game
 
 In the `Hexen` folder run:
@@ -55,4 +85,4 @@ bun install
 
 ## Uninstall
 
-Delete the `Hexen` folder. To remove Bun as well, run `yay -Rns bun-bin`. Your best score and the sound setting are stored in the browser (see [Settings](Settings)); clear the site data for `localhost` in your browser to remove them.
+Delete the `Hexen` folder. To remove Bun as well, run `yay -Rns bun-bin` on Arch Linux, or delete the `~/.bun` folder if you used the install script. Your best score and the sound setting are stored in the browser (see [Settings](Settings)); clear the site data for `localhost` in your browser to remove them.
