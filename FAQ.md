@@ -6,7 +6,7 @@ Bun is not installed or not on your `PATH`. Install it as described in [Installa
 
 ## The page is blank or the address does not load
 
-Make sure `bun run dev` is still running in a terminal and that you opened the exact address it printed (by default `http://localhost:5173/`). If port 5173 is taken, Vite picks the next free port and prints it.
+Make sure `bun run dev` is still running in a terminal and that you opened the exact address it printed (by default `http://localhost:5173/`). If port 5173 is taken by another program, Vite picks the next free port (for example `5174`) and prints it. If `bun run dev` is already running for the same `Hexen` folder (for example in a forgotten terminal), the second start stops with the error `Found another Vite dev process for this project at http://localhost:5173/`; use the running one or stop it with `Ctrl` + `C` first.
 
 ## The game does not react to my clicks
 
@@ -14,11 +14,11 @@ While the board settles after a move (pieces hopping or clearing), the game igno
 
 ## Can I play with the keyboard?
 
-No. Hexen is played with a mouse, touch screen or pen only.
+No. The game itself is played with a mouse, touch screen or pen only. The engine has a few keys for developers (performance overlay and screen capture), but they do not move stacks; see [Command Line](Command-Line#engine-keys).
 
 ## Why is the game so small or so big?
 
-The game draws a 180 × 320 pixel portrait screen and scales it up to fit your browser window while keeping the pixels sharp. Resize the window or use the browser zoom to change the size.
+The game draws a 180 × 320 pixel portrait screen and scales it up to fit your browser window while keeping the pixels sharp. It grows to at most 720 × 1280 pixels (4 times); in a larger window it stays at that size with black borders around it. Resize the window or use the browser zoom to change the size.
 
 ## My best score is gone
 

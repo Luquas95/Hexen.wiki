@@ -1,6 +1,6 @@
 # Command Line
 
-Hexen has no keyboard shortcuts in the game; it is played with the pointer (see [Basic Usage](Basic-Usage)). This page lists the commands you run in the `Hexen` folder, the address parameter and the browser console helpers.
+The game is played with the pointer (see [Basic Usage](Basic-Usage)). This page lists the commands you run in the `Hexen` folder, the address parameters, the engine keys and the browser console helpers.
 
 ## Commands
 
@@ -54,6 +54,18 @@ The game engine BLIT386 reads these parameters from the address. They have no va
 Without `?backend=software` the engine uses WebGPU when the browser supports it and falls back to the software renderer otherwise.
 
 Combine several parameters with `&`, for example `http://localhost:4173/?nosplash&seed=42`.
+
+## Engine keys
+
+The game engine BLIT386 adds these keys for developers. None of them changes the game.
+
+| Key | Works with | Result |
+|---|---|---|
+| `` ` `` (backquote, the key left of `1`) | `bun run dev` and the built game | Shows or hides the performance overlay at the top: renderer (`webgpu` or `software`), screen size `180x320`, frames per second and frame time. Press it again to hide it. |
+| `F9` | `bun run dev` only | Copies the current screen as a picture to the clipboard. The console prints `[BT] Frame copied to clipboard`. |
+| `Shift` + `F9` | `bun run dev` only | Saves the current screen as a PNG file named `blit386-capture-<date>-<time>.png` into your downloads. |
+
+The small `~` icon in the bottom left corner is the engine's reminder of the overlay key.
 
 ## Browser console
 

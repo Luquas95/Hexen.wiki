@@ -1,6 +1,6 @@
 # Basic Usage
 
-Hexen is played only with the pointer: a mouse, a touch screen or a pen. There are no keyboard controls.
+Hexen is played only with the pointer: a mouse, a touch screen or a pen. The game has no keyboard controls (the engine keys for developers are listed in [Command Line](Command-Line#engine-keys)).
 
 ![A game in progress: stacks on the board, two stacks left in the tray, HAMMER 2, SND ON and SWAP 2 buttons](images/mid-game.png)
 
