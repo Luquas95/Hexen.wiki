@@ -37,7 +37,7 @@ If your system or browser asks for reduced motion (`prefers-reduced-motion`), He
 
 ## Difficulty numbers
 
-The rules use the numbers at the top of `src/logic.js`. If you change them while `bun run dev` is running, the game in the browser keeps the game in progress; the new values apply from the next new game. Reload the page to start over with the new values.
+The rules use the numbers at the top of `src/logic.js`. If you change them while `bun run dev` is running, the game in the browser keeps the game in progress. Some numbers take effect in that game right away (for example `CLEAR_COUNT`: the next settle already uses the new value), others only from the next new game (for example `START_HAMMERS`). Reload the page to start over with all new values.
 
 | Name | Default | Meaning |
 |---|---|---|
