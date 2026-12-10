@@ -28,7 +28,7 @@ If you release where no empty cell is highlighted, you hear a short low "deny" s
 1. Tap (click without moving) a stack in the tray. It lifts up, bounces slightly and a lavender cell appears under it: the stack is selected.
 2. Tap an empty open cell on the board. The stack is placed there.
 
-- Tapping anywhere on the board or in the tray area that is not an empty open cell or a tray stack cancels the selection.
+- Tapping anywhere above the buttons at the bottom that is not an empty open cell or a tray stack cancels the selection, also the space above the board and the score line.
 - Tapping another tray stack selects that one instead. Tapping the selected stack again keeps it selected.
 - Of the buttons at the bottom, `HAMMER` cancels the selection when it turns on hammer mode, and `SWAP` cancels it when a swap is used (not with `SWAP 0`, which only plays the "deny" sound). The sound button `SND ON` / `SND OFF` never cancels it; the stack stays selected.
 

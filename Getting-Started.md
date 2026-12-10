@@ -1,6 +1,6 @@
 # Getting Started
 
-This page walks you through your first game. It uses the address parameter `?seed=42`, so you get exactly the same stacks as in the screenshots below.
+This page walks you through your first game. It uses the address parameter `?seed=42`, so you get the same stacks as in the screenshots below. If your system or browser asks for reduced motion, use `?seed=42&noreducedmotion` instead; otherwise the stacks differ from the first clear on (see [Command Line](Command-Line#address-parameter-seed)).
 
 1. Start the game server as described in [Installation](Installation#start-the-game):
 

@@ -19,7 +19,11 @@ The hammer removes one whole stack from the board.
 
 2. Tap a stack on the board. It breaks apart with a flash, the cell becomes empty and the hammer count goes down by one. The board then settles again, so neighbors can merge.
 
-To cancel without using the hammer, tap `HAMMER` again, or tap a place on the board where there is no stack.
+To cancel without using the hammer, do one of these:
+
+- Tap `HAMMER` again.
+- Tap anywhere above the buttons where there is no stack on the board: an empty or locked cell, the tray, or the space around them.
+- Use `SWAP` (when you have a swap left): the swap happens, and the hammer stays unused.
 
 If you have no hammer, or there is no stack on the board, tapping `HAMMER` only plays the "deny" sound.
 

@@ -39,6 +39,10 @@ The screenshots in this wiki use `?seed=42`. The value is read as a number and m
 | `?seed=1e1` | the same as `?seed=10` (number notation is accepted) |
 | `?seed=abc` or `?seed=1.5` | not a whole number: random stacks |
 
+The browser console shows the warning `[BT] Ignoring ?seed=…: it must be a whole number.` for every value that is not written as plain digits, also for `?seed=` and `?seed=1e1`. The warning comes from the engine; the game itself still uses `0` and `10` for these two, as the table says. With plain digits the console shows `[BT] Seeded BT.random from ?seed=42`.
+
+The same seed gives the same game only if you make the same moves and the reduced motion setting is the same: the flying specks (see [Settings](Settings#reduced-motion)) use random numbers too, so with reduced motion on, the stacks differ from the first clear on. Add `&noreducedmotion` (for example `?seed=42&noreducedmotion`) to get the stacks of the screenshots whatever your system setting is.
+
 ## Engine address parameters
 
 The game engine BLIT386 reads these parameters from the address. They have no value; just add the name:
@@ -65,7 +69,7 @@ The game engine BLIT386 adds these keys for developers. None of them changes the
 | `F9` | `bun run dev` only | Copies the current screen as a picture to the clipboard. The console prints `[BT] Frame copied to clipboard`. |
 | `Shift` + `F9` | `bun run dev` only | Saves the current screen as a PNG file named `blit386-capture-<date>-<time>.png` into your downloads. |
 
-The small `~` icon in the bottom left corner is the engine's reminder of the overlay key.
+The small `~` icon in the bottom left corner works as a button: click or tap it to show or hide the same overlay (also on a touch screen without a keyboard). On the title screen this click also starts a new game.
 
 ## Browser console
 
