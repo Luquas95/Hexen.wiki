@@ -31,6 +31,6 @@ This page walks you through your first game. It uses the address parameter `?see
 
    ![The banner NEW CELL UNLOCKED at score 12, one outer cell is now grey and open](images/cell-unlocked.png)
 
-8. The game is over when every open cell holds a stack and you have no hammer left. Click anywhere after the **GAME OVER** box appears to play again.
+8. The game is over when every open cell holds a stack and you have no hammer left. The **GAME OVER** box appears; clicks are ignored for a moment (under one second) until the blinking text **TAP TO PLAY AGAIN** appears. Then click anywhere to play again.
 
 Next: [Basic Usage](Basic-Usage) explains both ways to place stacks, and [Rules](Rules) explains scoring in detail.

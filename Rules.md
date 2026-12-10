@@ -8,7 +8,7 @@ The board is a hexagon of 19 cells. At the start the 7 inner cells are open and 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Score | 10 | 20 | 30 | 45 | 60 | 80 | 100 | 125 | 150 | 180 | 215 | 250 |
 
-The hint `NEXT CELL AT N` under the score shows the next threshold. When your score reaches it, the cell opens with a sparkle and the banner `NEW CELL UNLOCKED`.
+The hint `NEXT CELL AT N` under the score shows the next threshold. When your score reaches it, the cell opens with a sparkle and the banner `NEW CELL UNLOCKED` appears, unless a later banner of the same move replaces it (for example `+1 SWAP` at 100 points; see [Hammer and Swap](Hammer-and-Swap)).
 
 ![The banner NEW CELL UNLOCKED after the score passed 10](images/cell-unlocked.png)
 

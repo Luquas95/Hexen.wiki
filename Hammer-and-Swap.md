@@ -7,7 +7,7 @@ The two helper buttons at the bottom of the screen show how many uses you have l
 | Hammer | 2 | every 150 points (at 150, 300, 450 …) | 9 |
 | Swap | 2 | every 100 points (at 100, 200, 300 …) | 9 |
 
-When you earn one, the banner `+1 HAMMER` or `+1 SWAP` appears. A button is dimmed while the board settles and when its count is 0.
+When you earn one, the banner `+1 HAMMER` or `+1 SWAP` appears. Only one banner is shown at a time: if several things happen after the same move, you see only the last one in this order: `NEW CELL UNLOCKED`, `+1 HAMMER`, `+1 SWAP`, `NEW COLOR!`. For example, at 300 points you get a hammer and a swap but see only `+1 SWAP`; check the numbers on the buttons. A button is dimmed while the board settles and when its count is 0.
 
 ## Hammer
 

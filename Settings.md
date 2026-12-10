@@ -37,7 +37,7 @@ If your system or browser asks for reduced motion (`prefers-reduced-motion`), He
 
 ## Difficulty numbers
 
-The rules use the numbers at the top of `src/logic.js`. Change them and the running game (`bun run dev`) reloads with the new values.
+The rules use the numbers at the top of `src/logic.js`. If you change them while `bun run dev` is running, the game in the browser keeps the game in progress; the new values apply from the next new game. Reload the page to start over with the new values.
 
 | Name | Default | Meaning |
 |---|---|---|
@@ -48,8 +48,9 @@ The rules use the numbers at the top of `src/logic.js`. Change them and the runn
 | `UNLOCK_THRESHOLDS` | `[10, 20, 30, 45, 60, 80, 100, 125, 150, 180, 215, 250]` | Scores that open the outer cells |
 | `START_HAMMERS` | `2` | Hammers at the start |
 | `START_SWAPS` | `2` | Swaps at the start |
+| `MAX_COLORS` | `7` | Most colors in play. It is calculated as `START_COLORS` plus the number of values in `COLOR_THRESHOLDS`; do not change it directly. |
 | `MAX_HELPERS` | `9` | Most hammers or swaps you can hold |
 | `HAMMER_EVERY` | `150` | Points per extra hammer |
 | `SWAP_EVERY` | `100` | Points per extra swap |
 
-After a change, run `bun test`. The tests read most of these numbers, so they keep passing; only a change of `BOARD_RADIUS` makes the test that expects 19 cells fail.
+After a change, run `bun test`. Some tests expect the default values and fail after a change: the test `colors are added as the score grows` expects 3 colors at the start and 7 at most (it fails when you change `START_COLORS` or the number of values in `COLOR_THRESHOLDS`), and the board test expects 19 cells (it fails when you change `BOARD_RADIUS`).

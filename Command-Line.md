@@ -19,7 +19,16 @@ bun run build
 bun run preview
 ```
 
-The second command prints `Local:   http://localhost:4173/`.
+The second command prints `Local:   http://localhost:4173/`. The built game first shows the BLIT386 engine logo for a moment and then the title screen. The development server (`bun run dev`) skips the logo.
+
+### Logo parameters `?nosplash` and `?splash`
+
+| Address ends with | Result |
+|---|---|
+| `?nosplash` | The built game starts without the BLIT386 logo. |
+| `?splash` | The development server also shows the BLIT386 logo. |
+
+You can combine parameters with `&`, for example `http://localhost:4173/?nosplash&seed=42`.
 
 ## Address parameter `?seed=`
 
@@ -29,9 +38,19 @@ Add `?seed=` with a whole number to the address to get the same stacks every tim
 http://localhost:5173/?seed=42
 ```
 
-The screenshots in this wiki use `?seed=42`. Without the parameter, or with a value that is not a whole number, the stacks are random.
+The screenshots in this wiki use `?seed=42`. The value is read as a number and must be a whole number:
+
+| Address ends with | Result |
+|---|---|
+| no `?seed=` | random stacks |
+| `?seed=42` | always the same stacks for 42 |
+| `?seed=` (empty value) | the same as `?seed=0` |
+| `?seed=1e1` | the same as `?seed=10` (number notation is accepted) |
+| `?seed=abc` or `?seed=1.5` | not a whole number: random stacks |
 
 ## Browser console
+
+Both helpers work only with the development server (`bun run dev`). In the built game (`bun run build`, `bun run preview`) the console reports `ReferenceError: BT is not defined`.
 
 Open the browser's developer tools on the game page and use the console:
 
