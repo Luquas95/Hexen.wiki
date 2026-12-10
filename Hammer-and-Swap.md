@@ -1,0 +1,28 @@
+# Hammer and Swap
+
+The two helper buttons at the bottom of the screen show how many uses you have left: `HAMMER 2` and `SWAP 2` at the start of a game.
+
+| Helper | At start | You earn one more | Most you can hold |
+|---|---|---|---|
+| Hammer | 2 | every 150 points (at 150, 300, 450 …) | 9 |
+| Swap | 2 | every 100 points (at 100, 200, 300 …) | 9 |
+
+When you earn one, the banner `+1 HAMMER` or `+1 SWAP` appears. A button is dimmed while the board settles and when its count is 0.
+
+## Hammer
+
+The hammer removes one whole stack from the board.
+
+1. Tap `HAMMER`. The button turns yellow, the banner `TAP A STACK TO SMASH` appears and the stacks on the board bob up and down.
+
+   ![Hammer mode: the HAMMER button is yellow and the banner says TAP A STACK TO SMASH](images/hammer-mode.png)
+
+2. Tap a stack on the board. It breaks apart with a flash, the cell becomes empty and the hammer count goes down by one. The board then settles again, so neighbors can merge.
+
+To cancel without using the hammer, tap `HAMMER` again, or tap a place on the board where there is no stack.
+
+If you have no hammer, or there is no stack on the board, tapping `HAMMER` only plays the "deny" sound.
+
+## Swap
+
+Tap `SWAP` to replace the whole tray with three new stacks. This also refills slots you have already used. The swap count goes down by one. With `SWAP 0` the button only plays the "deny" sound.
